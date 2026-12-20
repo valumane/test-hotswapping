@@ -22,7 +22,7 @@ class Main {
     private static void afficher(Toto toto) {
         int valeur = toto.getN();
         Echelle echelle = new Echelle(valeur);
-        JFrame fenetre = new JFrame("Échelle de getN()");
+        JFrame fenetre = new JFrame("Oscilloscope de getN()");
         fenetre.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         fenetre.add(echelle);
         fenetre.pack();

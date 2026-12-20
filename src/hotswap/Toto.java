@@ -20,6 +20,6 @@ public class Toto {
     }
 
     public int getN(){
-        return 5;
+        return 6;
     }
 }
