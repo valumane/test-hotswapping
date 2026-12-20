@@ -12,7 +12,6 @@ class Main {
         if (GraphicsEnvironment.isHeadless()) {
             while (true) {
                 System.out.println(x.getN());
-                Thread.sleep(1000);
             }
         }
 
